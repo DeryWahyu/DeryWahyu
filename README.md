@@ -56,5 +56,5 @@
 </p>
 
 <p align="center">
-  <sub>⏰ Last updated at: <!-- LAST_UPDATED -->11 December 2026, 17:56 WIB<!-- /LAST_UPDATED --></sub>
+  <sub>⏰ Last updated at: <!-- LAST_UPDATED -->12 December 2026, 12:57 WIB<!-- /LAST_UPDATED --></sub>
 </p>
