@@ -23,16 +23,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gamblock-AI/Gamblock-AI-Apps"><picture>
-    <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/gamblock-mobile-dark.webp" />
-    <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/gamblock-mobile-light.webp" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/gamblock-dark.webp" />
-    <img src="./assets/gamblock-light.webp" width="49%" alt="Gamblock-AI · A mobile app that uses on-device AI to detect gambling content. Flutter, Go and Next.js." /></picture></a>
-  <a href="https://github.com/DeryWahyu/mit-week-guardian-lab"><picture>
-    <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/guardian-mobile-dark.webp" />
-    <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/guardian-mobile-light.webp" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/guardian-dark.webp" />
-    <img src="./assets/guardian-light.webp" width="49%" alt="GuardianLab · A toolkit for checking suspicious links, QR codes and Android APKs. Next.js, JADX and AI." /></picture></a>
+  <a href="https://derywahyuperdana.tech/en#experience"><picture>
+    <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/experience-mobile-dark.webp" />
+    <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/experience-mobile-light.webp" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.webp" />
+    <img src="./assets/experience-light.webp" width="100%" alt="Experience · LMS Web Developer and Video Editor Intern at UMKM Hebat from June to October 2025. Administrator and Video Editor at HIMATIKA from September 2024 to September 2026." /></picture></a>
 </p>
 
 <p align="center">
@@ -40,7 +35,7 @@
     <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/awards-mobile-dark.webp" />
     <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/awards-mobile-light.webp" />
     <source media="(prefers-color-scheme: dark)" srcset="./assets/awards-dark.webp" />
-    <img src="./assets/awards-light.webp" width="100%" alt="Recognition · PKM-KC funding in 2026 as the Creative and UI/UX Specialist on Gamblock-AI. Second place in Himatic Web Development as a Backend Developer." /></picture></a>
+    <img src="./assets/awards-light.webp" width="100%" alt="Recognition · PKM-KC funding in 2026 as Creative and UI/UX Specialist. Second place in Web Development at Himatic as Backend Developer and at MIT-WEEK as Frontend and Backend Developer." /></picture></a>
 </p>
 
 <p align="center">
@@ -65,22 +60,22 @@
 </p>
 
 <p align="center">
-  <a href="https://derywahyuperdana.tech/en#projects"><picture>
+  <a href="https://derywahyuperdana.tech"><picture>
     <source media="(max-width: 960px)" srcset="./assets/portfolio-mobile.webp" />
-    <img src="./assets/portfolio.webp" width="23%" alt="Portfolio" /></picture></a>
+    <img src="./assets/portfolio.webp" width="28%" alt="Web Portofolio" /></picture></a>
   <a href="https://www.linkedin.com/in/derywahyuperdana"><picture>
     <source media="(max-width: 960px)" srcset="./assets/linkedin-mobile.webp" />
-    <img src="./assets/linkedin.webp" width="23%" alt="LinkedIn" /></picture></a>
+    <img src="./assets/linkedin.webp" width="22%" alt="LinkedIn" /></picture></a>
   <a href="https://www.instagram.com/derywhy_"><picture>
     <source media="(max-width: 960px)" srcset="./assets/instagram-mobile.webp" />
-    <img src="./assets/instagram.webp" width="23%" alt="Instagram" /></picture></a>
+    <img src="./assets/instagram.webp" width="22%" alt="Instagram" /></picture></a>
   <a href="mailto:derywahyuperdana185@gmail.com"><picture>
     <source media="(max-width: 960px)" srcset="./assets/email-mobile.webp" />
-    <img src="./assets/email.webp" width="23%" alt="Email" /></picture></a>
+    <img src="./assets/email.webp" width="22%" alt="Email" /></picture></a>
 </p>
 
 <details>
-<summary>Text version and project links</summary>
+<summary>Text version and links</summary>
 
 **[Dery Wahyu Perdana](https://derywahyuperdana.tech)** · Full-stack Web & Mobile Developer and video editor in Yogyakarta, Indonesia. I study Informatics at Universitas Teknologi Yogyakarta.
 
@@ -95,20 +90,21 @@ As a Full-stack Developer, I built a Laravel point of sale for staff to manage s
 - MySQL, PostgreSQL, Firebase, Supabase and Linux
 - Git, Postman, VS Code, Figma and Docker
 
-**[More projects](https://derywahyuperdana.tech/en#projects)**
+**[Experience](https://derywahyuperdana.tech/en#experience)**
 
-- [Gamblock-AI](https://github.com/Gamblock-AI/Gamblock-AI-Apps) uses on-device AI to detect gambling content. It also includes a [web dashboard](https://github.com/Gamblock-AI/Gamblock-AI-Website).
-- [GuardianLab](https://github.com/DeryWahyu/mit-week-guardian-lab) checks URLs and QR codes for phishing indicators and analyzes Android APKs.
+- **UMKM Hebat** · LMS Web Developer & Video Editor Intern, June–October 2025
+- **HIMATIKA** · Administrator & Video Editor, September 2024–September 2026
 
 **[Recognition](https://derywahyuperdana.tech/en#awards)**
 
-- PKM-KC funding in 2026 · Creative and UI/UX Specialist on the Gamblock-AI team
+- PKM-KC funding in 2026 · Creative & UI/UX Specialist
 - Second place in Himatic Web Development · Backend Developer
+- Second place in MIT-WEEK Web Development · Frontend & Backend Developer
 
-[LinkedIn](https://www.linkedin.com/in/derywahyuperdana) · [Instagram](https://www.instagram.com/derywhy_) · [Email](mailto:derywahyuperdana185@gmail.com)
+[Web Portofolio](https://derywahyuperdana.tech) · [LinkedIn](https://www.linkedin.com/in/derywahyuperdana) · [Instagram](https://www.instagram.com/derywhy_) · [Email](mailto:derywahyuperdana185@gmail.com)
 
 </details>
 
 <p align="center">
-  <sub>Last updated <!-- LAST_UPDATED -->28 December 2026, 18:52 WIB<!-- /LAST_UPDATED --></sub>
+  <sub>Last updated <!-- LAST_UPDATED -->28 December 2026, 19:02 WIB<!-- /LAST_UPDATED --></sub>
 </p>
