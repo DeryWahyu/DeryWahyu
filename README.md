@@ -23,6 +23,14 @@
 </p>
 
 <p align="center">
+  <a href="https://derywahyuperdana.tech/en#projects"><picture>
+    <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/focus-mobile-dark.webp" />
+    <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/focus-mobile-light.webp" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.webp" />
+    <img src="./assets/focus-light.webp" width="100%" alt="Engineering Focus · Backend &amp; API, Frontend, Mobile Development and Database Architecture. Explore my web and mobile work." /></picture></a>
+</p>
+
+<p align="center">
   <a href="https://derywahyuperdana.tech/en#awards"><picture>
     <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/awards-mobile-dark.webp" />
     <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/awards-mobile-light.webp" />
@@ -81,6 +89,13 @@ As a Full-stack Developer, I built a Laravel point of sale for staff to manage s
 - Laravel, Next.js, React, Flutter and Tailwind CSS
 - MySQL, PostgreSQL, Firebase, Supabase and Linux
 - Git, Postman, VS Code, Figma and Docker
+
+**[Engineering Focus](https://derywahyuperdana.tech/en#projects)**
+
+- **Backend & API** · I make checkout retries safe so a second request doesn’t create a duplicate order.
+- **Frontend** · I build dashboards where staff can manage orders and filter sales reports by date.
+- **Mobile Development** · I use Flutter to show available tables and notify customers when orders are ready.
+- **Database Architecture** · I use MySQL transactions and row locks to keep stock accurate during checkout.
 
 **[Recognition](https://derywahyuperdana.tech/en#awards)**
 
