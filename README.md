@@ -1,60 +1,53 @@
-<h1 align="center">Hi there, I'm Dery Wahyu Perdana</h1>
-<p align="center"> <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Matrix Code Animation" /> </p>
-<h3 align="center">
-   Informatics Student at University of Technology Yogyakarta | Web & Mobile Developer
-</h3>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
+    <img src="./assets/profile-banner-light.svg" alt="Dery Wahyu Perdana" width="896" />
+  </picture>
+</h1>
+
+<p align="center"><strong>Full-stack Web &amp; Mobile Developer</strong></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Web+and+Mobile+Development;Always+Learning+New+Things" alt="Typing SVG" />
+  <a href="https://derywahyuperdana.tech"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/derywahyuperdana">LinkedIn</a> ·
+  <a href="mailto:derywahyuperdana185@gmail.com">Email</a> ·
+  <a href="https://www.instagram.com/derywhy_">Instagram</a>
 </p>
 
----
+## About
 
-## About Me
+I'm an Informatics student at **Universitas Teknologi Yogyakarta**. I build web apps and APIs with Laravel and Next.js, and mobile apps with Flutter.
 
--  Informatics Student at **University of Technology Yogyakarta**
--  Focusing on **Full-Stack Web & Mobile Development**
--  Currently building projects with **Laravel and Flutter**
--  Working with **HTML, CSS, JavaScript, PHP, Python, Tailwind CSS, Dart**
--  Reach me at: **[derywahyuperdana185@gmail.com](mailto:derywahyuperdana185@gmail.com)**
+## Featured project · Ciks Coffee
 
----
+As a **Full-stack Developer**, I worked on both the staff dashboard and the customer app for an integrated coffee shop management and ordering system.
 
-##  Languages and Tools
+- **Web · Laravel and MySQL** — Point of sale, inventory management, and financial reporting.
+- **Mobile · Flutter and Firebase** — Self-ordering, real-time order tracking, and table availability.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <br><br>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+[View the mobile source code](https://github.com/DeryWahyu/ciks_coffee_mobile)
 
+## Other projects
 
-##  Connect with Me
+- **[Gamblock-AI](https://github.com/Gamblock-AI/Gamblock-AI-Apps)** · A team project that uses on-device AI to detect gambling content and supports users with interventions. Also see the [web dashboard](https://github.com/Gamblock-AI/Gamblock-AI-Website).
+- **[GuardianLab](https://github.com/DeryWahyu/mit-week-guardian-lab)** · A digital safety platform that checks URLs and QR codes for phishing indicators and performs static analysis of Android APKs.
+
+[Explore more projects in my portfolio](https://derywahyuperdana.tech/en#projects)
+
+## Technologies
+
+- **Web and APIs** · Laravel, PHP, Go, Next.js, TypeScript, Tailwind CSS
+- **Mobile** · Flutter, Dart, Firebase
+- **Data and tools** · MySQL, PostgreSQL, Python, Git, Postman, Linux
+
+## Recognition
+
+- **PKM-KC Funding 2026** · Creative and UI/UX Specialist on the Gamblock-AI team.
+- **Himatic Web Development, 2nd Place** · Backend Developer on the competition team.
+
+[See the awards in my portfolio](https://derywahyuperdana.tech/en#awards)
 
 <p align="center">
-  <a href="mailto:derywahyuperdana185@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/derywahyuperdana"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/derywhy_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
-
----
-
-<p align="center">
-  <i>Thanks for visiting my GitHub profile!</i>
-</p>
-
-<p align="center">
-  <sub>⏰ Last updated at: <!-- LAST_UPDATED -->28 December 2026, 08:21 WIB<!-- /LAST_UPDATED --></sub>
+  <sub>Last updated <!-- LAST_UPDATED -->28 December 2026, 18:21 WIB<!-- /LAST_UPDATED --></sub>
 </p>
