@@ -23,14 +23,6 @@
 </p>
 
 <p align="center">
-  <a href="https://derywahyuperdana.tech/en#experience"><picture>
-    <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/experience-mobile-dark.webp" />
-    <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/experience-mobile-light.webp" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.webp" />
-    <img src="./assets/experience-light.webp" width="100%" alt="Experience · LMS Web Developer and Video Editor Intern at UMKM Hebat from June to October 2025. Administrator and Video Editor at HIMATIKA from September 2024 to September 2026." /></picture></a>
-</p>
-
-<p align="center">
   <a href="https://derywahyuperdana.tech/en#awards"><picture>
     <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/awards-mobile-dark.webp" />
     <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/awards-mobile-light.webp" />
@@ -89,11 +81,6 @@ As a Full-stack Developer, I built a Laravel point of sale for staff to manage s
 - Laravel, Next.js, React, Flutter and Tailwind CSS
 - MySQL, PostgreSQL, Firebase, Supabase and Linux
 - Git, Postman, VS Code, Figma and Docker
-
-**[Experience](https://derywahyuperdana.tech/en#experience)**
-
-- **UMKM Hebat** · LMS Web Developer & Video Editor Intern, June–October 2025
-- **HIMATIKA** · Administrator & Video Editor, September 2024–September 2026
 
 **[Recognition](https://derywahyuperdana.tech/en#awards)**
 
