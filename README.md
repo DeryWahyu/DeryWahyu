@@ -24,10 +24,10 @@
 
 <p align="center">
   <a href="https://derywahyuperdana.tech/en#projects"><picture>
-    <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/focus-mobile-dark.webp" />
-    <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/focus-mobile-light.webp" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.webp" />
-    <img src="./assets/focus-light.webp" width="100%" alt="Engineering Focus · Backend &amp; API, Frontend, Mobile Development and Database Architecture. Explore my web and mobile work." /></picture></a>
+    <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="./assets/how-i-work-mobile-dark.webp" />
+    <source media="(max-width: 960px) and (prefers-color-scheme: light)" srcset="./assets/how-i-work-mobile-light.webp" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/how-i-work-dark.webp" />
+    <img src="./assets/how-i-work-light.webp" width="100%" alt="How I Work · Plan, design, code, test and deploy. Explore my web and mobile work." /></picture></a>
 </p>
 
 <p align="center">
@@ -90,12 +90,13 @@ As a Full-stack Developer, I built a Laravel point of sale for staff to manage s
 - MySQL, PostgreSQL, Firebase, Supabase and Linux
 - Git, Postman, VS Code, Figma and Docker
 
-**[Engineering Focus](https://derywahyuperdana.tech/en#projects)**
+**[How I Work](https://derywahyuperdana.tech/en#projects)**
 
-- **Backend & API** · I make checkout retries safe so a second request doesn’t create a duplicate order.
-- **Frontend** · I build dashboards where staff can manage orders and filter sales reports by date.
-- **Mobile Development** · I use Flutter to show available tables and notify customers when orders are ready.
-- **Database Architecture** · I use MySQL transactions and row locks to keep stock accurate during checkout.
+1. **Plan** · Define what users need to do.
+2. **Design** · Sketch the flow and screen layouts.
+3. **Code** · Connect the UI to the API.
+4. **Test** · Check key flows and edge cases.
+5. **Deploy** · Release the app and check it live.
 
 **[Recognition](https://derywahyuperdana.tech/en#awards)**
 
