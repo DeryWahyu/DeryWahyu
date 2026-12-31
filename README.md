@@ -109,5 +109,5 @@ As a Full-stack Developer, I built a Laravel point of sale for staff to manage s
 </details>
 
 <p align="center">
-  <sub>Last updated <!-- LAST_UPDATED -->31 December 2026, 13:49 WIB<!-- /LAST_UPDATED --></sub>
+  <sub>Last updated <!-- LAST_UPDATED -->01 January 2027, 00:20 WIB<!-- /LAST_UPDATED --></sub>
 </p>
